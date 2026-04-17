@@ -1,0 +1,12 @@
+# .github/FUNDING.yml
+# Funding config for all cryptic-node repositories.
+# Placed in the .github repo, this applies org-wide to any repo
+# that doesn't have its own FUNDING.yml.
+
+# Uncomment if you enroll in GitHub Sponsors:
+# github: [cryptic-node]
+
+custom:
+  - https://getalby.com/p/ghostnode          # ⚡ Lightning (replace with your Alby handle)
+  - https://primal.net/p/npub1axr49qkexxmcm0g2tac3uawzmk59gaupsgy5fw5sfuscumq79h9qjh47gn      # Nostr profile — zap directly
+#  - https://cryptic-node.com/donate             # Sovereign donate page (BTC, LN, Nostr)
